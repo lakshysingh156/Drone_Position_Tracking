@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>drone_dashboard</name>
+  <version>1.0.0</version>
+  <description>
+    Live drone position tracking dashboard for PX4 SITL on ROS 2 Humble.
+    Subscribes to PX4 uORB topics bridged over uXRCE-DDS and renders
+    X/Y/Z position, altitude, arming state and the flight path with Matplotlib.
+  </description>
+  <maintainer email="lakshay@todo.todo">Lakshay</maintainer>
+  <license>MIT</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>px4_msgs</exec_depend>
+  <exec_depend>python3-matplotlib</exec_depend>
+  <exec_depend>python3-tk</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
